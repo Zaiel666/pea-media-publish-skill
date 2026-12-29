@@ -1,0 +1,72 @@
+/* === 豌豆绿 · 简洁高级互联网排版（适配 md.doocs.org，深浅色模式通用） === */
+/* 用法：打开 https://md.doocs.org -> 左上角「样式」->「自定义 CSS」-> 全部粘贴进去关闭即可 */
+
+#output,
+#output .container {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 15.5px;
+  line-height: 1.82;
+  color: #24292f;
+  letter-spacing: 0.4px;
+}
+
+h2 {
+  display: block;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1b4324;
+  border-left: 3.5px solid #3fa358;
+  background-color: #f5fbf6;
+  padding: 7px 14px;
+  margin: 30px 0 16px 0;
+  border-radius: 0 6px 6px 0;
+}
+
+p {
+  margin: 15px 0;
+  color: #24292f;
+  letter-spacing: 0.4px;
+}
+
+strong {
+  color: #1f6b33;
+  font-weight: 700;
+}
+
+blockquote {
+  border-left: 3px solid #82cf92;
+  background-color: #f8fcf9;
+  color: #57606a;
+  padding: 10px 14px;
+  margin: 18px 0;
+  border-radius: 4px;
+  font-size: 14.5px;
+}
+
+blockquote > p {
+  color: #57606a;
+  font-size: 14.5px;
+  letter-spacing: 0.4px;
+  margin: 0;
+}
+
+li {
+  margin: 8px 0;
+  color: #24292f;
+  letter-spacing: 0.4px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e6efe8;
+  margin: 28px 0;
+}
+
+img {
+  border-radius: 8px;
+  border: 1px solid #e6efe8;
+}
